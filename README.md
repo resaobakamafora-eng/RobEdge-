@@ -1,0 +1,2 @@
+# RobEdge-
+Algorithmic Trading EA
